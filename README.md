@@ -1,6 +1,6 @@
 B.A. from Fudan university
 
-Currently learning AI4Med; Sodility & developing on Remix
+Currently learning AI4Med, Agentic RL; Sodility & developing on Remix
 
 My graduate studies is conducted at Shanghai Innovation Institute & Shanghai Artificial Intelligence Laboratory.
 
