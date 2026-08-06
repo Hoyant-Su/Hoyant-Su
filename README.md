@@ -1,5 +1,7 @@
 B.A. from Fudan University
+
 Currently learning AI4Med, Agentic RL; Solidity & developing on Remix.
+
 Ph.D. student at Shanghai Innovation Institute & Shanghai Artificial Intelligence Laboratory.
 
 <!--
