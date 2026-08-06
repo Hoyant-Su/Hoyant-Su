@@ -1,9 +1,6 @@
-B.A. from Fudan university
-
-Currently learning AI4Med, Agentic RL; Sodility & developing on Remix
-
-My graduate studies is conducted at Shanghai Innovation Institute & Shanghai Artificial Intelligence Laboratory.
-
+B.A. from Fudan University
+Currently learning AI4Med, Agentic RL; Solidity & developing on Remix.
+Ph.D. student at Shanghai Innovation Institute & Shanghai Artificial Intelligence Laboratory.
 
 <!--
 **Hoyant-Su/Hoyant-Su** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
