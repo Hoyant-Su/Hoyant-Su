@@ -1,8 +1,4 @@
-B.A. from Fudan University
-
-Currently learning AI4Med, Agentic RL; Solidity & developing on Remix.
-
-Ph.D. student at Shanghai Innovation Institute & Shanghai Artificial Intelligence Laboratory.
+research focusing on LLM agents, agentic reinforcement learning, efficient inference for coding & CLI agents, and autonomous scientific synthesis—spanning multi-turn credit assignment (A³ / ShellOps), adaptive structured agentic inference (JevSpawn), native non-Transformer speculative decoding (Spancast), and living domain genealogies (SciLineage). Previously, I also worked on multimodal medical AI and vision–language agent systems.
 
 <!--
 **Hoyant-Su/Hoyant-Su** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
