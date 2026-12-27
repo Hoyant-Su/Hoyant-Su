@@ -1,16 +1,18 @@
-Research focusing on LLM agents, agentic reinforcement learning, efficient inference for coding & CLI agents, and autonomous scientific synthesis—spanning multi-turn credit assignment (A³ / ShellOps), adaptive structured agentic inference (JevSpawn), native non-Transformer speculative decoding (Spancast), and living domain genealogies (SciLineage). Previously, I also worked on multimodal medical AI and vision–language agent systems.
+### Hi, I'm Haoyang Su
 
-<!--
-**Hoyant-Su/Hoyant-Su** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Ph.D. student at Fudan University and Shanghai Innovation Institute. My research focuses on **LLM agents**, **agentic reinforcement learning**, **efficient inference and speculative decoding**, **looped / recurrent-depth Transformers**, and **AI for Science** (including multimodal medical AI and scientific synthesis).
 
-Here are some ideas to get you started:
+Always open to research collaborations, open-source engineering, and discussions. Feel free to reach out anytime.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Homepage](https://hoyant-su.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=a5INLkEAAAAJ) · [Hugging Face](https://huggingface.co/Hoyant-Su) · [X / Twitter](https://x.com/HaoyangSu_) · [ORCID](https://orcid.org/0000-0003-3378-1440) · [Email](mailto:hysu24@m.fudan.edu.cn)
+
+---
+
+### Selected Research & Open-Source Projects
+
+- **[Looped-Transformers](https://github.com/Hoyant-Su/Looped-Transformers)** — *A Survey of Looped Transformers* ([HAL Preprint](https://hal.science/hal-05922742), [Interactive Explorer](https://huggingface.co/spaces/Hoyant-Su/Looped-Transformers-Explorer)): 250-page survey and living catalog covering 670+ works on recurrent-depth Transformers, latent reasoning, and test-time compute scaling.
+- **[Spancast](https://github.com/Hoyant-Su/Spancast)** — *Non-Transformer Universal Speculative Decoding* ([arXiv:2612.05048](https://arxiv.org/abs/2612.05048), [PyPI](https://pypi.org/project/spancast-serving/), [Weights](https://huggingface.co/Hoyant-Su/Spancast)): A single 98.6M token-only drafter with stock vLLM and SGLang plugin support across 17 open LLMs without target-specific retraining.
+- **[SciLineage](https://github.com/Hoyant-Su/SciLineage)** — *Living Domain Genealogies for Scientific Synthesis* ([arXiv:2612.24627](https://arxiv.org/abs/2612.24627), [Demo](https://hoyant-su.github.io/scilineage-demo/?v=4)): Autonomous synthesis and lineage tracking of scientific literature.
+- **[JevSpawn](https://github.com/Hoyant-Su/JevSpawn)** — *Adaptive Structured Agentic Inference* ([arXiv:2610.00437](https://arxiv.org/abs/2610.00437)): Efficient structured execution for coding and CLI agents.
+- **[Agentic-RL-A3](https://github.com/Hoyant-Su/Agentic-RL-A3)** — *A³ / ShellOps* (**NeurIPS 2026**, [arXiv:2605.08013](https://arxiv.org/abs/2605.08013), [Model](https://huggingface.co/Hoyant-Su/A3-Qwen3-14B)): Multi-turn credit assignment for agentic reinforcement learning.
+- **Multimodal Medical AI** — *LAMMI-Pathology* (**AAAI 2027 Oral**, [arXiv:2602.18773](https://arxiv.org/abs/2602.18773), [Dataset](https://huggingface.co/datasets/Hoyant-Su/LAMMI)) and the community-driven [MedLib Open Benchmark](https://github.com/Hoyant-Su/medlib-benchmark).
